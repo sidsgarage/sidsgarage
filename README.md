@@ -6,7 +6,7 @@
 
 ## Hi, I am Siddhartha 👋
 
-<img src="./images/profile.jpeg" alt="that time with mike" width="350" />
+<img src="./images/profile.jpeg" alt="that time with mike" width="900" />
 
 
 
