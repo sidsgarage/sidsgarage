@@ -1,11 +1,12 @@
 <div align="center">
-  <img src="./welcome.png" alt="welcome to my github" />
+  <img src="./images/welcome.png" alt="welcome to my github" />
 </div>
 
 <br />
 
 ## Hi, I am Siddhartha 👋
 
-![Profile Photo](./images/profile.jpeg)
+<img src="./images/profile.jpeg" alt="that time with mike" width="350" />
+
 
 
