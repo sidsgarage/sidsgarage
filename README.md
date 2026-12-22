@@ -6,6 +6,6 @@
 
 ## Hi, I am Siddhartha 👋
 
-![Profile Photo](./profile.jpeg)
+![Profile Photo](./images/profile.jpeg)
 
 
