@@ -1,11 +1,10 @@
 <div align="center">
-  <img src="<img width="2741" height="393" alt="welcometomygithub-welcometomygithub" src="https://github.com/user-attachments/assets/ceeace60-3984-4066-a2f8-551a528f2f23" />
-" alt="Welcome to my Github Profile" />
+  <img src="./welcome.png" alt="welcome to my github" />
 </div>
 
 <br />
 
-## Hi, I am [Your Name] 👋
+## Hi, I am Siddhartha 👋
 
 <img align="right" width="250" src="YOUR_IMAGE_URL_HERE" alt="My Photo" />
 
@@ -39,3 +38,4 @@ I also have experience with:
 - ![Frontend](https://shields.io)![Tools](https://shields.io)
 - ![Infrastructure](https://shields.io)![Tools](https://shields.io)
 - ![Databases](https://shields.io)![Tools](https://shields.io)
+
